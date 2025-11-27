@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results skipped="0" failed="0" ignored="0" total="1" passed="1">
+  <reporter-output>
+  </reporter-output>
+  <suite name="Default suite" duration-ms="84470" started-at="2022-05-02T12:42:04 IST" finished-at="2022-05-02T12:43:29 IST">
+    <groups>
+    </groups>
+    <test name="Default test" duration-ms="84470" started-at="2022-05-02T12:42:04 IST" finished-at="2022-05-02T12:43:29 IST">
+      <class name="test1.test">
+        <test-method status="PASS" signature="method()[pri:0, instance:test1.test@130f889]" name="method" duration-ms="83871" started-at="2022-05-02T12:42:05 IST" finished-at="2022-05-02T12:43:28 IST">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- method -->
+      </class> <!-- test1.test -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
